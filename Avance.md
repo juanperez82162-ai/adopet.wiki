@@ -21,6 +21,4 @@ Van **4 de 9 módulos**, terminados de punta a punta (pantallas, servidor y base
 - **Revisión automática en GitHub** (lint, build y pruebas) antes de aceptar cada cambio en la rama principal.
 - **Seguridad:** límite de intentos, cabeceras de seguridad y CORS restringido.
 
-## Capturas
-
-<!-- Arrastra aquí las capturas de la app: GitHub las sube solas. -->
+La aplicación se muestra funcionando en vivo durante la sustentación.
