@@ -11,10 +11,12 @@ La fundación no sabe **qué mascota le conviene a cada persona** ni **cómo le 
 
 ## La solución
 
-- **Compatibilidad:** un cuestionario calcula qué mascotas encajan con cada adoptante.
+- **Compatibilidad:** el adoptante pide una mascota del catálogo o responde un cuestionario que calcula cuáles encajan con él.
 - **Proceso controlado:** el staff formaliza la adopción con plazos.
-- **Seguimiento:** 3 meses de prueba con revisiones y un semáforo de alerta.
+- **Seguimiento:** 3 meses de prueba con revisiones calificadas con un semáforo.
+- **Alertas:** el sistema avisa solo cuando algo necesita atención, al staff y al adoptante.
+- **Panel del staff:** una vista diaria de qué mascotas hay, qué trámites vencen y cómo van las adopciones en prueba.
 
 ## Tecnología
 
-React · Node.js + Express · Oracle XE 21c (Docker) · JWT · Flyway
+React · Node.js + Express · Oracle XE 21c (Docker) · JWT · Flyway · node-cron
